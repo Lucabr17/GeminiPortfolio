@@ -997,5 +997,14 @@
     "positions_value": 52481.04,
     "positions": 11,
     "complete": true
+  },
+  {
+    "date": "2026-12-15",
+    "nav": NaN,
+    "cash": NaN,
+    "sleeve_value": 0.0,
+    "positions_value": 52631.52,
+    "positions": 11,
+    "complete": true
   }
 ]
